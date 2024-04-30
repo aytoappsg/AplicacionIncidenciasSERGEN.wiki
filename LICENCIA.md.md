@@ -1,0 +1,3 @@
+Licencia (LICENCIA.md)
+
+El archivo de licencia contiene información sobre la licencia bajo la cual se distribuye el proyecto AplicacionIncidenciasSERGEN. Describe los términos y condiciones de uso, distribución y modificación del software, y especifica los derechos y responsabilidades tanto para los desarrolladores como para los usuarios finales. En este caso, el proyecto está bajo la Licencia MIT, que es una licencia de código abierto permisiva ampliamente utilizada.
