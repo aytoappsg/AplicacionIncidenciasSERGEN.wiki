@@ -1,3 +1,3 @@
-## Pautas de Contribución (CONTRIBUCION.md)
+## Pautas de Contribución (CONTRIBUCION)
 
 Las pautas de contribución establecen las reglas y recomendaciones para contribuir al proyecto AplicacionIncidenciasSERGEN. Incluyen información sobre cómo enviar solicitudes de extracción (pull requests), estándares de codificación, directrices para informes de errores y sugerencias, y otros aspectos importantes para colaborar en el desarrollo del proyecto.
