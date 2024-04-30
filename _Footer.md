@@ -1,5 +1,3 @@
-Por supuesto, aquí está la información de la Licencia MIT que puedes agregar a la página de la wiki de tu proyecto:
-
 ---
 
 # Licencia MIT
